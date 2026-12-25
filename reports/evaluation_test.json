@@ -1,0 +1,7 @@
+{
+  "modele": "Random Forest",
+  "f1_macro": 0.6619269028722272,
+  "rappel_macro": 0.7156141227875287,
+  "accuracy": 0.9623871614844534,
+  "effectif_test": 1994
+}
